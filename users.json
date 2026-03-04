@@ -1,0 +1,46 @@
+{
+    "users": [
+        {
+            "username": "admin",
+            "hashed_password": "$2b$12$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjPGga31S",
+            "role": "admin",
+            "is_active": true
+        },
+        {
+            "username": "bruger1",
+            "hashed_password": "$2b$12$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjPGga31S",
+            "role": "user",
+            "is_active": true
+        },
+        {
+            "username": "gaest1",
+            "hashed_password": "$2b$12$EixZaYVK1fsbw1ZfbX3OXePaWxn96p36WQoeG6Lruj3vjPGga31S",
+            "role": "guest",
+            "is_active": true
+        },
+        {
+            "username": "moha",
+            "hashed_password": "$2b$12$TmMZawEL294ZBHuOvPDZN.NM1nq1CjyyDqfsQLNP0ka1zvDamFHEm",
+            "role": "admin",
+            "is_active": true
+        },
+        {
+            "username": "mohaa",
+            "hashed_password": "$2b$12$yE9FDtqJnNz0Th5SAAFJvuL4qUxfmuJ/cXKEai1HT/FWiTa4kvZ7y",
+            "role": "admin",
+            "is_active": true
+        },
+        {
+            "username": "m",
+            "hashed_password": "$2b$12$SlpqQnWxSK5vysCcDO4Mg.hncH05pyq734/gwrxufqC0NbtSWYDi.",
+            "role": "user",
+            "is_active": true
+        },
+        {
+            "username": "ms",
+            "hashed_password": "$2b$12$Rm0Y4lvID.LsOgDplkwQM.c/bjF80Y1fq4fQ58agdjfqq88GDjUzy",
+            "role": "user",
+            "is_active": true
+        }
+    ]
+}
